@@ -1,0 +1,6 @@
+{
+  "name": "Chinese Word Chain Suggester",
+  "description": "Một công cụ gợi ý nối từ tiếng Trung theo Hán tự hoặc Pinyin với giải nghĩa tiếng Việt.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
